@@ -12,6 +12,35 @@
             "url": "https://www.niaid.nih.gov/research/mali-university-clinical-research-center",
             "parentOrganization": [
                 "NIAID"
+            ],
+            "funding": [
+                {
+                    "@type": "MonetaryGrant",
+                    "identifier": "TW011426",
+                    "funder": {
+                        "@type": "Organization",
+                        "name": "John E. Fogarty International Center",
+                        "parentOrganization": "National Institutes of Health"
+                    }
+                },
+                {
+                    "@type": "MonetaryGrant",
+                    "identifier": "TW010350",
+                    "funder": {
+                        "@type": "Organization",
+                        "name": "John E. Fogarty International Center",
+                        "parentOrganization": "National Institutes of Health"
+                    }
+                },
+                {
+                    "@type": "MonetaryGrant",
+                    "identifier": "TW012737",
+                    "funder": {
+                        "@type": "Organization",
+                        "name": "John E. Fogarty International Center",
+                        "parentOrganization": "National Institutes of Health"
+                    }
+                }
             ]
         }
     ],

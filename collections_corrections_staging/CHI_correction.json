@@ -14,6 +14,17 @@
             "url": "https://www.niaid.nih.gov/research/nih-center-human-immunology-inflammation-and-autoimmunity-chi",
             "parentOrganization": [
                 "NIH"
+            ],
+            "funding": [
+                {
+                    "@type": "MonetaryGrant",
+                    "identifier": "HL006163",
+                    "funder": {
+                        "@type": "Organization",
+                        "name": "National Heart, Lung, and Blood Institute",
+                        "parentOrganization": "National Institutes of Health"
+                    }
+                }
             ]
         }
     ],

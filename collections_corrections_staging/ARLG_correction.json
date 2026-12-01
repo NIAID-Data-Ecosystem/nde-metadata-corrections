@@ -12,6 +12,45 @@
             "url": "https://arlg.org/",
             "parentOrganization": [
                 "NIAID"
+            ],
+            "sameAs": "https://data.niaid.nih.gov/resources?id=dde_d688c570b468d1b4",
+            "funding": [
+                {
+                    "@type": "MonetaryGrant",
+                    "identifier": "AI104681",
+                    "funder": {
+                        "@type": "Organization",
+                        "name": "National Institute of Allergy and Infectious Diseases",
+                        "parentOrganization": "National Institutes of Health"
+                    }
+                },
+                {
+                    "@type": "MonetaryGrant",
+                    "identifier": "AI093969",
+                    "funder": {
+                        "@type": "Organization",
+                        "name": "National Institute of Allergy and Infectious Diseases",
+                        "parentOrganization": "National Institutes of Health"
+                    }
+                },
+                {
+                    "@type": "MonetaryGrant",
+                    "identifier": "AI168420",
+                    "funder": {
+                        "@type": "Organization",
+                        "name": "National Institute of Allergy and Infectious Diseases",
+                        "parentOrganization": "National Institutes of Health"
+                    }
+                },
+                {
+                    "@type": "MonetaryGrant",
+                    "identifier": "AI143910",
+                    "funder": {
+                        "@type": "Organization",
+                        "name": "National Institute of Allergy and Infectious Diseases",
+                        "parentOrganization": "National Institutes of Health"
+                    }
+                }
             ]
         }
     ],

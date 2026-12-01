@@ -12,6 +12,80 @@
             "url": "https://immunespace.org/",
             "parentOrganization": [
                 "NIAID"
+            ],
+            "funding": [
+                {
+                    "@type": "MonetaryGrant",
+                    "identifier": "AI089992-11",
+                    "funder": {
+                        "@type": "Organization",
+                        "name": "National Institute of Allergy and Infectious Diseases",
+                        "parentOrganization": "National Institutes of Health"
+                    }
+                },
+                {
+                    "@type": "MonetaryGrant",
+                    "identifier": "AI118626-08",
+                    "funder": {
+                        "@type": "Organization",
+                        "name": "National Institute of Allergy and Infectious Diseases",
+                        "parentOrganization": "National Institutes of Health"
+                    }
+                },
+                {
+                    "@type": "MonetaryGrant",
+                    "identifier": "AI128914-07",
+                    "funder": {
+                        "@type": "Organization",
+                        "name": "National Institute of Allergy and Infectious Diseases",
+                        "parentOrganization": "National Institutes of Health"
+                    }
+                },
+                {
+                    "@type": "MonetaryGrant",
+                    "identifier": "AI128949-06",
+                    "funder": {
+                        "@type": "Organization",
+                        "name": "National Institute of Allergy and Infectious Diseases",
+                        "parentOrganization": "National Institutes of Health"
+                    }
+                },
+                {
+                    "@type": "MonetaryGrant",
+                    "identifier": "AI167891-01",
+                    "funder": {
+                        "@type": "Organization",
+                        "name": "National Institute of Allergy and Infectious Diseases",
+                        "parentOrganization": "National Institutes of Health"
+                    }
+                },
+                {
+                    "@type": "MonetaryGrant",
+                    "identifier": "AI167899-01",
+                    "funder": {
+                        "@type": "Organization",
+                        "name": "National Institute of Allergy and Infectious Diseases",
+                        "parentOrganization": "National Institutes of Health"
+                    }
+                },
+                {
+                    "@type": "MonetaryGrant",
+                    "identifier": "AI167903-01",
+                    "funder": {
+                        "@type": "Organization",
+                        "name": "National Institute of Allergy and Infectious Diseases",
+                        "parentOrganization": "National Institutes of Health"
+                    }
+                },
+                {
+                    "@type": "MonetaryGrant",
+                    "identifier": "AI168631-01",
+                    "funder": {
+                        "@type": "Organization",
+                        "name": "National Institute of Allergy and Infectious Diseases",
+                        "parentOrganization": "National Institutes of Health"
+                    }
+                }
             ]
         }
     ],

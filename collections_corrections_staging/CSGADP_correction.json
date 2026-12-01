@@ -12,6 +12,35 @@
             "url": "https://www.niaid.nih.gov/research/cooperative-study-group-autoimmune-disease-prevention",
             "parentOrganization": [
                 "NIAID"
+            ],
+            "funding": [
+                {
+                    "@type": "MonetaryGrant",
+                    "identifier": "AI101990",
+                    "funder": {
+                        "@type": "Organization",
+                        "name": "National Institute of Allergy and Infectious Diseases",
+                        "parentOrganization": "National Institutes of Health"
+                    }
+                },
+                {
+                    "@type": "MonetaryGrant",
+                    "identifier": "AI101981",
+                    "funder": {
+                        "@type": "Organization",
+                        "name": "National Institute of Allergy and Infectious Diseases",
+                        "parentOrganization": "National Institutes of Health"
+                    }
+                },
+                {
+                    "@type": "MonetaryGrant",
+                    "identifier": "AI130841",
+                    "funder": {
+                        "@type": "Organization",
+                        "name": "National Institute of Allergy and Infectious Diseases",
+                        "parentOrganization": "National Institutes of Health"
+                    }
+                }
             ]
         }
     ],

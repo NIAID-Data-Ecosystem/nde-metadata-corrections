@@ -12,6 +12,27 @@
             "url": "https://creid-network.org/",
             "parentOrganization": [
                 "NIAID"
+            ],
+            "sameAs": "https://data.niaid.nih.gov/resources?id=dde_a9b3520c04bee12f",
+            "funding": [
+                {
+                    "@type": "MonetaryGrant",
+                    "identifier": "MH129701",
+                    "funder": {
+                        "@type": "Organization",
+                        "name": "National Institute of Mental Health",
+                        "parentOrganization": "National Institutes of Health"
+                    }
+                },
+                {
+                    "@type": "MonetaryGrant",
+                    "identifier": "AI163118",
+                    "funder": {
+                        "@type": "Organization",
+                        "name": "National Institute of Allergy and Infectious Diseases",
+                        "parentOrganization": "National Institutes of Health"
+                    }
+                }
             ]
         }
     ],

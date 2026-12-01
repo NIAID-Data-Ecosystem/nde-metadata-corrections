@@ -12,6 +12,18 @@
             "url": "https://www.citisletstudy.org/",
             "parentOrganization": [
                 "NIAID"
+            ],
+            "sameAs": "https://data.niaid.nih.gov/resources?id=dde_8d4b77513ed6ad7e",
+            "funding": [
+                {
+                    "@type": "MonetaryGrant",
+                    "identifier": "DK070431",
+                    "funder": {
+                        "@type": "Organization",
+                        "name": "National Institute of Diabetes and Digestive and Kidney Diseases",
+                        "parentOrganization": "National Institutes of Health"
+                    }
+                }
             ]
         }
     ],

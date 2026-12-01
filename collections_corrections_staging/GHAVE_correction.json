@@ -13,6 +13,13 @@
             "parentOrganization": [
                 "NIAID",
                 "Bill and Melinda Gates Foundation"
+            ],
+            "sameAs": "https://data.niaid.nih.gov/resources?id=dde_e9d72e4aabfe2561",
+            "funding": [
+                {
+                    "@type": "MonetaryGrant",
+                    "identifier": "272200700056C"
+                }
             ]
         }
     ],

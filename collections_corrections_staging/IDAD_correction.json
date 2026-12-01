@@ -12,6 +12,17 @@
             "url": "https://www.niaid.nih.gov/research/immune-drivers-autoimmune-disease-idad",
             "parentOrganization": [
                 "NIAID"
+            ],
+            "funding": [
+                {
+                    "@type": "MonetaryGrant",
+                    "identifier": "AI176320",
+                    "funder": {
+                        "@type": "Organization",
+                        "name": "National Institute of Allergy and Infectious Diseases",
+                        "parentOrganization": "National Institutes of Health"
+                    }
+                }
             ]
         }
     ],

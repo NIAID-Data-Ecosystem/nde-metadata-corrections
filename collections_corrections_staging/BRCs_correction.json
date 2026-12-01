@@ -12,10 +12,51 @@
             "url": "https://www.niaid.nih.gov/research/bioinformatics-resource-centers",
             "parentOrganization": [
                 "NIAID"
+            ],
+            "funding": [
+                {
+                    "@type": "MonetaryGrant",
+                    "identifier": "AG062334",
+                    "funder": {
+                        "@type": "Organization",
+                        "name": "National Institute on Aging",
+                        "parentOrganization": "National Institutes of Health"
+                    }
+                },
+                {
+                    "@type": "MonetaryGrant",
+                    "identifier": "U24AI183849",
+                    "funder": {
+                        "@type": "Organization",
+                        "name": "National Institute of Allergy and Infectious Diseases",
+                        "parentOrganization": "National Institutes of Health"
+                    }
+                },
+                {
+                    "@type": "MonetaryGrant",
+                    "identifier": "U24AI183870",
+                    "funder": {
+                        "@type": "Organization",
+                        "name": "National Institute of Allergy and Infectious Diseases",
+                        "parentOrganization": "National Institutes of Health"
+                    }
+                },
+                {
+                    "@type": "MonetaryGrant",
+                    "identifier": "U24AI183840",
+                    "funder": {
+                        "@type": "Organization",
+                        "name": "National Institute of Allergy and Infectious Diseases",
+                        "parentOrganization": "National Institutes of Health"
+                    }
+                }
             ]
         }
     ],
     "fundingIdentifiers": [
-        "AG062334"
+        "AG062334",
+        "AI183849",
+        "AI183870",
+        "AI183840"
     ]
 }

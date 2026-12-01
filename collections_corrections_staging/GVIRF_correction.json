@@ -14,6 +14,18 @@
                 "NIAID",
                 "Bill and Melinda Gates Foundation",
                 "WHO"
+            ],
+            "sameAs": "https://data.niaid.nih.gov/resources?id=dde_4766adec19041df7",
+            "funding": [
+                {
+                    "@type": "MonetaryGrant",
+                    "identifier": "AI139547",
+                    "funder": {
+                        "@type": "Organization",
+                        "name": "National Institute of Allergy and Infectious Diseases",
+                        "parentOrganization": "National Institutes of Health"
+                    }
+                }
             ]
         }
     ],

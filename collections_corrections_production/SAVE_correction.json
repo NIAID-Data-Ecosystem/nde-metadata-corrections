@@ -13,6 +13,12 @@
             "parentOrganization": [
                 "NIAID",
                 "SARS-CoV-2 Interagency Group"
+            ],
+            "funding": [
+                {
+                    "@type": "MonetaryGrant",
+                    "identifier": "75N91019D00024"
+                }
             ]
         }
     ],

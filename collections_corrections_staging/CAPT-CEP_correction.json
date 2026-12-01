@@ -6,18 +6,48 @@
             "abstract": "The NIAID Centers for Accelerating Phage Therapy to Combat ESKAPE Pathogens (CAPT-CEP) Program represents the first NIAID-supported phage centers dedicated to developing phage-specific preclinical assays, tools, and models, as well as conducting essential studies to advance robust phage therapeutics and help prepare therapeutic candidates for future clinical studies.",
             "description": "The NIAID Centers for Accelerating Phage Therapy to Combat ESKAPE Pathogens (CAPT-CEP) Program represents the first NIAID-supported phage centers dedicated to developing phage-specific preclinical assays, tools, and models, as well as conducting essential studies to advance robust phage therapeutics and help prepare therapeutic candidates for future clinical studies. For more information, visit the NIAID program page: https://grants.nih.gov/grants/guide/rfa-files/RFA-AI-24-069.html",
             "alternateName": [
-                "Centers for Accelerating Phage Therapy to Combat ESKAPE Pathogens",
+                "NIAID Centers for Accelerating Phage Therapy to Combat ESKAPE Pathogens (CAPT-CEP) Program",
+                "NIAID Centers for Accelerating Phage Therapy to Combat ESKAPE Pathogens",
                 "CAPT-CEP"
             ],
             "url": "https://grants.nih.gov/grants/guide/rfa-files/RFA-AI-24-069.html",
             "parentOrganization": [
                 "NIAID"
+            ],
+            "funding": [
+                {
+                    "@type": "MonetaryGrant",
+                    "identifier": "P01AI195376",
+                    "funder": {
+                        "@type": "Organization",
+                        "name": "National Institute of Allergy and Infectious Diseases",
+                        "parentOrganization": "National Institutes of Health"
+                    }
+                },
+                {
+                    "@type": "MonetaryGrant",
+                    "identifier": "P01AI195327",
+                    "funder": {
+                        "@type": "Organization",
+                        "name": "National Institute of Allergy and Infectious Diseases",
+                        "parentOrganization": "National Institutes of Health"
+                    }
+                },
+                {
+                    "@type": "MonetaryGrant",
+                    "identifier": "P01AI196047",
+                    "funder": {
+                        "@type": "Organization",
+                        "name": "National Institute of Allergy and Infectious Diseases",
+                        "parentOrganization": "National Institutes of Health"
+                    }
+                }
             ]
         }
     ],
     "fundingIdentifiers": [
-        "P01AI195376",
-        "P01AI195327",
-        "P01AI196047"
+        "AI195376",
+        "AI195327",
+        "AI196047"
     ]
 }
