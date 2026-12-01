@@ -11,35 +11,6 @@
             "url": "https://www.niaid.nih.gov/research/t-cell-reagent-research-study-allergic-diseases",
             "parentOrganization": [
                 "NIAID"
-            ],
-            "funding": [
-                {
-                    "@type": "MonetaryGrant",
-                    "identifier": "AI140498",
-                    "funder": {
-                        "@type": "Organization",
-                        "name": "National Institute of Allergy and Infectious Diseases",
-                        "parentOrganization": "National Institutes of Health"
-                    }
-                },
-                {
-                    "@type": "MonetaryGrant",
-                    "identifier": "AI135731",
-                    "funder": {
-                        "@type": "Organization",
-                        "name": "National Institute of Allergy and Infectious Diseases",
-                        "parentOrganization": "National Institutes of Health"
-                    }
-                },
-                {
-                    "@type": "MonetaryGrant",
-                    "identifier": "AI135817",
-                    "funder": {
-                        "@type": "Organization",
-                        "name": "National Institute of Allergy and Infectious Diseases",
-                        "parentOrganization": "National Institutes of Health"
-                    }
-                }
             ]
         }
     ],

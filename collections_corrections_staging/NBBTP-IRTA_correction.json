@@ -12,17 +12,6 @@
             "url": "https://www.niaid.nih.gov/research/nbbtp-irta",
             "parentOrganization": [
                 "NIAID"
-            ],
-            "funding": [
-                {
-                    "@type": "MonetaryGrant",
-                    "identifier": "AI065359",
-                    "funder": {
-                        "@type": "Organization",
-                        "name": "National Institute of Allergy and Infectious Diseases",
-                        "parentOrganization": "National Institutes of Health"
-                    }
-                }
             ]
         }
     ],

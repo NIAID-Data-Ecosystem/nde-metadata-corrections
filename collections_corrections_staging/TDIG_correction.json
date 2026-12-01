@@ -12,17 +12,6 @@
             "url": "https://www.niaid.nih.gov/research/nih-targeted-delivery-interest-group",
             "parentOrganization": [
                 "NIH"
-            ],
-            "funding": [
-                {
-                    "@type": "MonetaryGrant",
-                    "identifier": "TR005355",
-                    "funder": {
-                        "@type": "Organization",
-                        "name": "National Center for Advancing Translational Sciences",
-                        "parentOrganization": "National Institutes of Health"
-                    }
-                }
             ]
         }
     ],

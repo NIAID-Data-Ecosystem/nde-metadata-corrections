@@ -13,18 +13,7 @@
             "parentOrganization": [
                 "European Union"
             ],
-            "sameAs": "https://data.niaid.nih.gov/resources?id=dde_03fb7b208bef7f72",
-            "funding": [
-                {
-                    "@type": "MonetaryGrant",
-                    "identifier": "AI001081",
-                    "funder": {
-                        "@type": "Organization",
-                        "name": "National Institute of Allergy and Infectious Diseases",
-                        "parentOrganization": "National Institutes of Health"
-                    }
-                }
-            ]
+            "sameAs": "https://data.niaid.nih.gov/resources?id=dde_03fb7b208bef7f72"
         }
     ],
     "fundingIdentifiers": [

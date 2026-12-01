@@ -11,62 +11,6 @@
             "url": "https://www.niaid.nih.gov/research/hiv-structural-bio",
             "parentOrganization": [
                 "NIAID"
-            ],
-            "funding": [
-                {
-                    "@type": "MonetaryGrant",
-                    "identifier": "AI170856",
-                    "funder": {
-                        "@type": "Organization",
-                        "name": "National Institute of Allergy and Infectious Diseases",
-                        "parentOrganization": "National Institutes of Health"
-                    }
-                },
-                {
-                    "@type": "MonetaryGrant",
-                    "identifier": "AI170752",
-                    "funder": {
-                        "@type": "Organization",
-                        "name": "National Institute of Allergy and Infectious Diseases",
-                        "parentOrganization": "National Institutes of Health"
-                    }
-                },
-                {
-                    "@type": "MonetaryGrant",
-                    "identifier": "AI170791",
-                    "funder": {
-                        "@type": "Organization",
-                        "name": "National Institute of Allergy and Infectious Diseases",
-                        "parentOrganization": "National Institutes of Health"
-                    }
-                },
-                {
-                    "@type": "MonetaryGrant",
-                    "identifier": "AI170792",
-                    "funder": {
-                        "@type": "Organization",
-                        "name": "National Institute of Allergy and Infectious Diseases",
-                        "parentOrganization": "National Institutes of Health"
-                    }
-                },
-                {
-                    "@type": "MonetaryGrant",
-                    "identifier": "AI170660",
-                    "funder": {
-                        "@type": "Organization",
-                        "name": "National Institute of Allergy and Infectious Diseases",
-                        "parentOrganization": "National Institutes of Health"
-                    }
-                },
-                {
-                    "@type": "MonetaryGrant",
-                    "identifier": "AI170855",
-                    "funder": {
-                        "@type": "Organization",
-                        "name": "National Institute of Allergy and Infectious Diseases",
-                        "parentOrganization": "National Institutes of Health"
-                    }
-                }
             ]
         }
     ],

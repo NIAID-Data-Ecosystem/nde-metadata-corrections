@@ -12,17 +12,6 @@
             "url": "https://www.niaid.nih.gov/research/technology-transfer-and-intellectual-property-office",
             "parentOrganization": [
                 "NIAID"
-            ],
-            "funding": [
-                {
-                    "@type": "MonetaryGrant",
-                    "identifier": "DK108689",
-                    "funder": {
-                        "@type": "Organization",
-                        "name": "National Institute of Diabetes and Digestive and Kidney Diseases",
-                        "parentOrganization": "National Institutes of Health"
-                    }
-                }
             ]
         }
     ],

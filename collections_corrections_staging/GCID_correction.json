@@ -12,53 +12,6 @@
             "url": "https://www.niaid.nih.gov/research/gcid-resources",
             "parentOrganization": [
                 "NIAID"
-            ],
-            "funding": [
-                {
-                    "@type": "MonetaryGrant",
-                    "identifier": "AI110818",
-                    "funder": {
-                        "@type": "Organization",
-                        "name": "National Institute of Allergy and Infectious Diseases",
-                        "parentOrganization": "National Institutes of Health"
-                    }
-                },
-                {
-                    "@type": "MonetaryGrant",
-                    "identifier": "AI110819",
-                    "funder": {
-                        "@type": "Organization",
-                        "name": "National Institute of Allergy and Infectious Diseases",
-                        "parentOrganization": "National Institutes of Health"
-                    }
-                },
-                {
-                    "@type": "MonetaryGrant",
-                    "identifier": "AI110820",
-                    "funder": {
-                        "@type": "Organization",
-                        "name": "National Institute of Allergy and Infectious Diseases",
-                        "parentOrganization": "National Institutes of Health"
-                    }
-                },
-                {
-                    "@type": "MonetaryGrant",
-                    "identifier": "AI144297",
-                    "funder": {
-                        "@type": "Organization",
-                        "name": "National Institute of Allergy and Infectious Diseases",
-                        "parentOrganization": "National Institutes of Health"
-                    }
-                },
-                {
-                    "@type": "MonetaryGrant",
-                    "identifier": "AI181767",
-                    "funder": {
-                        "@type": "Organization",
-                        "name": "National Institute of Allergy and Infectious Diseases",
-                        "parentOrganization": "National Institutes of Health"
-                    }
-                }
             ]
         }
     ],

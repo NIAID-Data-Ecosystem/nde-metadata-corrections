@@ -14,18 +14,7 @@
             "parentOrganization": [
                 "NIAID"
             ],
-            "sameAs": "https://data.niaid.nih.gov/resources?id=dde_20d2077cd3bb4503",
-            "funding": [
-                {
-                    "@type": "MonetaryGrant",
-                    "identifier": "75N93019C00052",
-                    "funder": {
-                        "@type": "Organization",
-                        "name": "National Institute of Allergy and Infectious Diseases",
-                        "parentOrganization": "National Institutes of Health"
-                    }
-                }
-            ]
+            "sameAs": "https://data.niaid.nih.gov/resources?id=dde_20d2077cd3bb4503"
         }
     ],
     "fundingIdentifiers": [
