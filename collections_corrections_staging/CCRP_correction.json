@@ -2,11 +2,11 @@
     "sourceOrganization": [
         {
             "@type": "ResearchProject",
-            "name": "NIAID CCRP Program",
+            "name": "NIH CCRP Program",
             "abstract": "The Chemical Countermeasures Research Program (CCRP) is a collaborative NIH-wide initiative that supports basic and preclinical translational research to discover and develop medical countermeasures against toxic chemical exposures. The program advances innovative treatment strategies to strengthen national medical preparedness, response, and recovery capabilities and protect civilian populations during and after chemical emergencies.",
             "description": "The Chemical Countermeasures Research Program (CCRP) supports the discovery and early development of medical countermeasures (MCMs) to advance the nation's medical and public health preparedness for, response to, and recovery from high consequence chemical disasters and emergencies. The civilian chemical threat spectrum includes toxic industrial chemicals, pesticides, pharmaceutical-based agents, and others that have been identified by the United States Government (USG) as Chemicals of Concern (CoC). These compounds are highly toxic and MCMs are urgently needed to. The CCRP is a trans-NIH initiative established by the NIAID in 2006 and involves partnerships with the NEI, NIAMS, NICHD, NIEHS, NIDA, and NINDS to execute the overall NIH Strategic Plan and Research Agenda for Medical Countermeasures Against Chemical Threats For more information, visit the NIAID program page: https://www.niaid.nih.gov/research/chemical-countermeasures-research-program",
             "alternateName": [
-                "NIAID Chemical Countermeasures Research Program",
+                "NIH Chemical Countermeasures Research Program",
                 "Chemical Countermeasures Research Program"
             ],
             "url": "https://www.niaid.nih.gov/research/chemical-countermeasures-research-program",
